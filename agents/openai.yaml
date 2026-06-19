@@ -1,0 +1,3 @@
+display_name: Connpass Search
+short_description: Search Connpass events, groups, users, and schedules directly from a local skill.
+default_prompt: Search Connpass for relevant Japanese tech events and summarize the best matches.
